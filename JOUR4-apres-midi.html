@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jour 4 — Après‑midi</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container">
+      <div class="brand">
+        <img src="Capture 5.PNG" alt="Logo" onerror="this.style.display='none'">
+        <div>
+          <h1>Le carnet de bord de mon stage d'observation</h1>
+          <p>Du 9 au 13 février 2026 — Entreprise d'accueil : <em>UNIS</em></p>
+        </div>
+      </div>
+      <div class='nav'>
+        <div class='day-group'><span class='day-title'>Lundi 9 février</span><span class='nav-links'><a class='nav-link'
+              href='JOUR1-matin.html'>Matin</a><a class='nav-link' href='JOUR1-apres-midi.html'>Après‑midi</a></span>
+        </div>
+        <div class='day-group'><span class='day-title'>Mardi 10 février</span><span class='nav-links'><a
+              class='nav-link' href='JOUR2-matin.html'>Matin</a><a class='nav-link'
+              href='JOUR2-apres-midi.html'>Après‑midi</a></span></div>
+        <div class='day-group'><span class='day-title'>Mercredi 11 février</span><span class='nav-links'><a
+              class='nav-link' href='JOUR3-matin.html'>Matin</a><a class='nav-link'
+              href='JOUR3-apres-midi.html'>Après‑midi</a></span></div>
+        <div class='day-group'><span class='day-title'>Jeudi 12 février</span><span class='nav-links'><a
+              class='nav-link' href='JOUR4-matin.html'>Matin</a><a class='nav-link active'
+              href='JOUR4-apres-midi.html'>Après‑midi</a></span></div>
+        <div class='day-group'><span class='day-title'>Vendredi 13 février</span><span class='nav-links'><a
+              class='nav-link' href='JOUR5-matin.html'>Matin</a><a class='nav-link'
+              href='JOUR5-apres-midi.html'>Après‑midi</a></span></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+      <article class="card">
+        <h2>Jour 4 — Après‑midi</h2>
+
+        <h3>Activités réalisées</h3>
+        <p>Décris précisément ce que tu as fait pendant cette demi‑journée. <span class="hint">Conseil : liste les
+            tâches dans l'ordre.</span></p>
+        <ul>
+          <li>…</li>
+          <li>…</li>
+        </ul>
+
+        <h3>Ce que j’ai appris</h3>
+        <p>Explique ce que tu as découvert (outils, métiers, notions). <span class="hint">Conseil : donne des exemples
+            concrets.</span></p>
+        <ul>
+          <li>…</li>
+        </ul>
+
+        <h3>Illustration (facultatif)</h3>
+        <p>Tu peux insérer une image, un schéma, ou une photo (si autorisée) :</p>
+        <img class="responsive" src="" alt="Mon illustration" />
+
+        <div class="actions">
+          <a class="btn outline" href="CARNET-DE-BORD.html">← Retour à l'accueil</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">Fait main en HTML/CSS — Généré pour apprentissage</div>
+  </footer>
+
+
+  <button class="btn pdf-btn"
+    onclick="(function(){var el=document.querySelector('.card'); html2pdf().from(el).save();})()">Télécharger le
+    PDF</button>
+
+</body>
+
+</html>
